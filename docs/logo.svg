@@ -1,0 +1,37 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <title>Jukebox cabinet</title>
+  <defs>
+    <linearGradient id="shell" x1="4.5" y1="0" x2="27.5" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34383c"/>
+      <stop offset="0.42" stop-color="#8a8f94"/>
+      <stop offset="1" stop-color="#3a3e42"/>
+    </linearGradient>
+    <radialGradient id="cone" cx="0.32" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#b9f0c4"/>
+      <stop offset="0.55" stop-color="#56c46c"/>
+      <stop offset="1" stop-color="#1c4e28"/>
+    </radialGradient>
+  </defs>
+
+  <path d="M 4.5 26.5
+           L 4.5 10.95
+           Q 16 0.35 27.5 10.95
+           L 27.5 26.5
+           Q 27.5 29.5 24.5 29.5
+           L 7.5 29.5
+           Q 4.5 29.5 4.5 26.5 Z"
+        fill="url(#shell)" stroke="#141517" stroke-width="0.9"/>
+
+  <rect x="7.1" y="9.4" width="17.8" height="10.6" rx="1.8" ry="1.8"
+        fill="#0c0d0f" stroke="#0a0b0c" stroke-width="0.9"/>
+
+  <g stroke="none">
+    <circle cx="10.6" cy="24.94" r="3.132" fill="#141517"/>
+    <circle cx="10.6" cy="24.94" r="2.7" fill="url(#cone)"/>
+    <circle cx="10.6" cy="24.94" r="0.81" fill="#101113"/>
+
+    <circle cx="21.4" cy="24.94" r="3.132" fill="#141517"/>
+    <circle cx="21.4" cy="24.94" r="2.7" fill="url(#cone)"/>
+    <circle cx="21.4" cy="24.94" r="0.81" fill="#101113"/>
+  </g>
+</svg>

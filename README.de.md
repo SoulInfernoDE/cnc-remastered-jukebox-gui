@@ -1,4 +1,8 @@
-# cnc-jukebox
+<h1 align="center">cnc-jukebox</h1>
+
+<p align="center">
+  <img src="docs/logo.svg" width="128" alt="cnc-jukebox-Logo">
+</p>
 
 *[English](README.md) · **Deutsch***
 
